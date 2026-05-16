@@ -1,0 +1,72 @@
+TRANSCRIPCIÓN: Laboratorio 9 - 07 Cards y Font Awesome.webm
+============================================================
+
+[00:00:00] Bien, nosotros ya habíamos grabado, como ustedes pueden ver, ya la imagen de los
+[00:00:05] poquemos y ya se despliegan en nuestro sitio intex no cierto. Como tal, nosotros ya
+[00:00:13] teníamos dentro de intex un enlace no cierto que es el que se está desplegando
+[00:00:18] acá, pero no está de una manera muy simpática, así que vamos a hacer algunas
+[00:00:23] modificaciones. En primer lugar fíjense que esto en realidad no es parte del
+[00:00:30] card, la idea es que solo se muestren estas tarjetas que nos entrega a Putstrap,
+[00:00:36] para lo cual voy a cambiar el título de la tarjeta que está aquí en Cart Title,
+[00:00:40] entonces, perdón, voy a copiarme esto y lo voy a poner acá.
+[00:00:46] Una vez que tenemos esto aquí nos dice que agreguemos alguna información sobre esto,
+[00:00:59] no cierto. Entonces vamos a agregar esa información. Nosotros, en este caso, vamos a ponerle,
+[00:01:11] solamente voy a ponerle, en este caso, la altura, por ejemplo, del poquemón, o cierto,
+[00:01:18] y de igual manera podemos mostrar en jompoquemón.hide, a ver qué pasa, ya por lo pronto esto,
+[00:01:29] le voy a dejar con el textóver, y me voy a copiar este enlace que habíamos puesto previamente,
+[00:01:39] no cierto. Perdón, el enlace, solo el poquemón,
+[00:01:44] y ahora le voy a reemplazar y ya puedo eliminar esto.
+[00:01:48] Listo, si yo reviso, ahora sí, tengo algo mucho más visible y le voy a poner aquí en ver.
+[00:02:03] Ya, entonces, ya tenemos incluso el primer botón que es la visualización de los detalles del
+[00:02:09] poquemón completamente funcional. A continuación, lo que vamos a proceder a hacer es básicamente
+[00:02:18] ponerle un icono aquí. Vamos a hacerlo de la siguiente manera. Para poder agregar nuestros
+[00:02:26] iconos, existe una librería que se llama Font Awesome. Ya, primero voy a ponerles el,
+[00:02:32] este es el tamaño real ahorita del sitio, por lo pronto, busquemos Font Awesome. Ya voy a buscar
+[00:02:40] una librería que se llama Font Awesome. Ya que básicamente es una colección de iconos que
+[00:02:47] nosotros ya podemos utilizar, entonces le voy a poner aquí en Star for Free. Ya,
+[00:02:54] aquí nos manda a hacer algunas cosas, no cierto, bueno, dice que podemos pagar, que podemos
+[00:03:00] agregar un kit, no cierto, etcétera, etcétera. Podemos incluso bajar y utilizarlo tal cual,
+[00:03:09] como hemos venido utilizando en el caso de Bootstrap. Hay otra manera, hay un sitio que se llama
+[00:03:15] este CDN, que es inicialmente donde habíamos bajado Bootstrap, pero ahora vamos a agregar lo que es
+[00:03:22] Font Awesome. Ya, busquemos que hay en CDN, y aquí hay el tema de lo que son los Fíjenseguin
+[00:03:34] montón de Font Awesome. ¿Cuál sería utilizar mejor? Pues evidentemente donde estarían todos,
+[00:03:41] vamos a ver cómo nos va con este. Entonces sencillamente le doy aquí para copiar y ya en nuestro
+[00:03:49] base.html sencillamente es lo mismo que agregar pues básicamente un CCS, ¿no? Sí, entonces proceda
+[00:04:02] a guardar, ahora bien, vamos a regresar acá y lo que sí nos va a ayudar es a buscar los
+[00:04:10] icos, ya, vamos a la búsqueda, ¿no cierto? Y por ejemplo lo que se busca en el de ver que yo había
+[00:04:20] puesto, y voy a cerrar ya esto, no me sirve, es como este ojito, ¿no? que está aquí. Entonces,
+[00:04:28] sencillamente ya puedo cerrar esto, sencillamente aquí busco un ojo y fíjense, ya me pasa esto,
+[00:04:36] ¿no? Mejor utilizar siempre los gratis, ¿no? Estos PRO es para ya lo que está ya previamente,
+[00:04:44] digamos, pagado, entonces voy a seleccionar este. Y aquí me dice exactamente cómo debo poner este,
+[00:04:53] pues ese ojo, ¿no? Puede ser solid regular, light, etcétera, ¿no?
+[00:05:05] Disto, voy a copiar esto, ya sólo dándole clic, se copia y en lugar de donde estábamos era
+[00:05:16] Nindex, no cierto, en lugar del texto que dice ver, voy a copiar esta clase, ya o este targ más
+[00:05:26] ventillo. ¿Histo? Entonces, si yo me regreso a mi sitio, a mi página inicial, fíjense, ya se me
+[00:05:37] ve el ojito para visualizar, ¿no? Entonces con eso ya hemos terminado dos cosas realmente, hemos terminado
+[00:05:46] la vista de los poquemos, lo cierto, y como tal la visualización de los detalles, que ustedes podrán
+[00:05:53] componerle de la mejor manera que crean posible, esto obviamente, si lo dejan así, se va a ver un
+[00:05:58] poco feo, sería bueno que le agreguen la imagen ya y que ustedes mismo practiquen un poco, ya,
+[00:06:04] ahora, súper bien, esto se ve mucho mejor, lo que necesitamos hacer, quisiera que primero
+[00:06:13] veamos esto, ya voy a agregar un poquemos más, ya que va a ser, escuírtel, o cierto, este es de
+[00:06:21] tipo agua, ¿cierto? de un peso que se dio, quince, catorce y una altura de un asventil cuatro,
+[00:06:32] ya el entrenador me da lo mismo, y aquí ya tengo uno de descargado,
+[00:06:42] voy a regresar a ver cómo está mi sitio, perdón, estoy un poquito ahí atascado,
+[00:06:51] fíjense, no hay hasta aquí la tercera tarjeta que es de escuírtel, vamos a hacer la siguiente,
+[00:06:57] voy a añadir otro poquemos más, ya que es este bulbasaur, ya este siname equivocos de
+[00:07:14] tipo planta, esto voy a tratar de hacer la mejor que pueda y voy a descargar,
+[00:07:21] de descargar este poquemos, las imágenes en tres de están súper chébres, la verdad, me gustan
+[00:07:29] mucho, entonces no importa que la marca de agua por lo pronto, y le guardo este imagen,
+[00:07:39] la marca lo dice bulbasaur, ya y finalmente agrego el nuevo poquemos, aquí en el administrador, guardo,
+[00:07:53] y ustedes pueden ver que el nuevo poquemos ya se va a una nueva fila, ¿no cierto?
+[00:08:00] y así se van creando filas de tres igual nuevamente, no si yo por ejemplo le pongo aquí solo
+[00:08:10] tres, si yo divido 12 entre tres, no cierto, recuerden que son dos espacios en cada fila,
+[00:08:17] entonces quiere decir que va a haber cuatro poquemos porque 12 para tres es cuatro, va a haber cuatro
+[00:08:23] por cada fila, entonces evidentemente si hicieron cuatro, o cierto, creo que con tres tiene un
+[00:08:33] poco más de un poco más de espacio esto, ¿no? Finalmente creo que está así como bastante pegado,
+[00:08:43] con todo voy a ponerle aquí un salto de línea para que no esté pegado, no es la mejor práctica,
+[00:08:49] lo mejor sería ponerle un padding margin alguna cosa, pero vale, se está muy bien, si es por ejemplo
+[00:08:57] en lugar de esto el guide progo 100 por ciento, por ejemplo fíjense que vaya a enar todo el espacio
+[00:09:05] de la cuadrícula y se va a haber mucho más proporcionado, esto ya son cuestión de estilos que ustedes van
+[00:09:10] a poder seguir manejando o como les dije podemos seguir modificando, bueno esto ya viene mucho de
+[00:09:19] parte de ustedes en realidad, ya esto voy a identar de la mejor manera posible, creo que ahí
+[00:09:28] está mucho mejor y podemos seguir trabajando ya en los formularios
